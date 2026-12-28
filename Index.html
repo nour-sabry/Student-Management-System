@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage your students easily</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Present</h3>
+                <p id="presentStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Absent</h3>
+                <p id="absentStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Grade</h3>
+                <p id="averageGrade">0</p>
+            </div>
+
+        </section>
+
+        <section class="student-form">
+
+            <h2>Add New Student</h2>
+
+            <input type="text" id="studentName"
+                placeholder="Student Name">
+
+            <input type="number" id="studentGrade"
+                placeholder="Student Grade">
+
+            <button id="addButton">Add Student</button>
+
+        </section>
+
+        <button id="exportButton">Export Students</button>
+        <button id="sortButton">Sort by Grade</button>
+
+        <section class="students-list">
+
+            <h2>Students List</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for a student..."
+            >
+
+            <select id="attendanceFilter">
+                <option value="All">All Students</option>
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+            </select>
+
+            <button id="resetButton">Reset Filters</button>
+
+            <div id="studentList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
